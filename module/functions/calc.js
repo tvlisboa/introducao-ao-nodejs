@@ -1,0 +1,13 @@
+var somafunction = require("./somar")
+var subtfunction = require("./subtrair")
+var multfunction = require("./multiplicar")
+var divifunction = require("./divisao")
+var restfunction = require("./resto")
+var mediafunction = require("./media")
+
+console.log(somafunction(10, 2))
+console.log(subtfunction(10, 2))
+console.log(multfunction(10, 2))
+console.log(divifunction(10, 2))
+console.log(restfunction(10, 2))
+console.log(mediafunction(10, 2))
